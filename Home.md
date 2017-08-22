@@ -2,14 +2,6 @@ EasyCIE(GUI) is a rule-based clinical information extraction tool for non-NLP([n
 
 Although this GUI component is designed to be extensible for adapting across different databases and wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
 
-## EasyCIE NLP components
-EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
-* [RuSH](https://github.com/jianlins/RuSH): an efficient, reliable, and easy adaptable rule-based sentence segmentation solution.
-* [FastNER](https://github.com/jianlins/FastNER): a speed-optimized dictionary-based (name entity recognition)[https://en.wikipedia.org/wiki/Named-entity_recognition] solution.
-* [FastContext](https://github.com/jianlins/FastContext): an optimized Java implementation of the ConText algorithm (https://www.ncbi.nlm.nih.gov/pubmed/23920642).
-* [FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java): allows customizable conversion among UIMA types.
-* [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java): allows to draw document level conclusion from mention level annotations using customizable rules.
-
 ## EasyCIE(GUI) functionalities
 <img src="https://lh6.googleusercontent.com/L6kpOrQimRAW8ZFr7qKLI7ot31QJPVBfnqBpG9SqvdHMeRSQxQyZ0eV_K0DCbbhAQXRg7Wn-=w1600-h794-rw" height="364" width="511" >
 
@@ -19,5 +11,15 @@ EasyCIE is under active development. The components are expanding rapidly. In th
 * Compare
 * Debug
 * Export
+
+## EasyCIE NLP components
+EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
+* [RuSH](https://github.com/jianlins/RuSH): an efficient, reliable, and easy adaptable rule-based sentence segmentation solution.
+* [FastNER](https://github.com/jianlins/FastNER): a speed-optimized dictionary-based (name entity recognition)[https://en.wikipedia.org/wiki/Named-entity_recognition] solution.
+* [FastContext](https://github.com/jianlins/FastContext): an optimized Java implementation of the ConText algorithm (https://www.ncbi.nlm.nih.gov/pubmed/23920642).
+* [FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java): allows customizable conversion among UIMA types.
+* [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java): allows to draw document level conclusion from mention level annotations using customizable rules.
+
+
 
 
