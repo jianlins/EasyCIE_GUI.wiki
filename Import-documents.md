@@ -10,3 +10,5 @@
 **3.** Choose the directory where your corpus locates, and click " **Select Folder** ."
 
 **4.** Click " **ImportDocuments** " botton.
+
+**5.** You can view the imported documents by click " **ViewImportedDocs** " botton.
