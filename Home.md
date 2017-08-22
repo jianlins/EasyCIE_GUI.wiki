@@ -6,11 +6,11 @@ Although this GUI component is designed to be easily extensible for adapting dif
 <img src="https://lh6.googleusercontent.com/L6kpOrQimRAW8ZFr7qKLI7ot31QJPVBfnqBpG9SqvdHMeRSQxQyZ0eV_K0DCbbhAQXRg7Wn-=w1600-h794-rw" height="364" width="511" >
 
 
-* Import: Import documents from files into database. Import [eHOST](http://ehostdoc.com/) or [Brat](http://brat.nlplab.org/) annotations as the reference standard. Import ontologies (https://github.com/Blulab-Utah/resource_ontologies)
-* RunEasyCIE: Execute the EasyCIE pipeline on imported data
-* Compare: Compare the pipeline output between different version or against the imported reference standard. 
-* Debug: Use a snippet of text to tackle the errors 
-* Export: Export the EasyCIE output into [eHOST](http://ehostdoc.com/), [Brat](http://brat.nlplab.org/) or UIMA [XMI](https://uima.apache.org/d/uimaj-2.4.0/tutorials_and_users_guides.html#ugr.tug.xmi_emf)format.
+* **Import**: Import documents from files into database. Import [eHOST](http://ehostdoc.com/) or [Brat](http://brat.nlplab.org/) annotations as the reference standard. Import ontologies (https://github.com/Blulab-Utah/resource_ontologies)
+* **RunEasyCIE**: Execute the EasyCIE pipeline on imported data
+* **Compare**: Compare the pipeline output between different version or against the imported reference standard. 
+* **Debug**: Use a snippet of text to tackle the errors 
+* **Export**: Export the EasyCIE output into [eHOST](http://ehostdoc.com/), [Brat](http://brat.nlplab.org/) or UIMA [XMI](https://uima.apache.org/d/uimaj-2.4.0/tutorials_and_users_guides.html#ugr.tug.xmi_emf)format.
 
 ## EasyCIE NLP components
 EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
