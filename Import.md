@@ -1,6 +1,6 @@
 Three types of importing are integrated in the module:
 
-* Import documents from files into database.
+* [Import documents](Import-documents) from files into database.
 <img src="https://lh5.googleusercontent.com/u0CfHmANPDX0ZKmsEahU5Ct1lQAJFgKf2THf2VXugsYpfx5C7bWLqhsB_D28ONHHHqHbFmgFn9A_SA=w1680-h944-rw" height="269" width="443" >
 
 * Import [eHOST](http://ehostdoc.com/) or [Brat](http://brat.nlplab.org/) annotations as the reference standard. 
