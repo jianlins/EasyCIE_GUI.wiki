@@ -11,6 +11,7 @@ EasyCIE is under active development. The components are expanding rapidly. In th
 * [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java): allows to draw document level conclusion from mention level annotations using customizable rules.
 
 ## EasyCIE(GUI) functionalities
+![a screenshot of EasyCIE](https://drive.google.com/a/uci.edu/file/d/0B0hTn1B4kXcPcXR3YjB1UnJIbU0/view?usp=sharing)
 * Import: Import documents from files into database. Import [eHOST](http://ehostdoc.com/) or [Brat](http://brat.nlplab.org/) annotations as the reference standard. Import ontologies ()
 * RunEasyCIE
 * Compare
