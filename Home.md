@@ -1,8 +1,8 @@
 EasyCIE(GUI) is a rule-based clinical information extraction tool for non-NLP([natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing)) expert users. It a GUI wrapper on top of [EasyCIE](https://github.com/jianlins/easycie), an UIMA-based command line version that allows executing on servers.
 
-Although this GUI component is designed to be extensible for wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
+Although this GUI component is designed to be extensible for adapting across different databases and wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
 
-# EasyCIE NLP components
+## EasyCIE NLP components
 EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
 * [RuSH](https://github.com/jianlins/RuSH): an efficient, reliable, and easy adaptable rule-based sentence segmentation solution.
 * [FastNER](https://github.com/jianlins/FastNER): a speed-optimized dictionary-based (name entity recognition)[https://en.wikipedia.org/wiki/Named-entity_recognition] solution.
@@ -10,5 +10,11 @@ EasyCIE is under active development. The components are expanding rapidly. In th
 * [FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java): allows customizable conversion among UIMA types.
 * [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java): allows to draw document level conclusion from mention level annotations using customizable rules.
 
+## EasyCIE(GUI) functionalities
+* Import: Import documents from files into database. Import [eHOST](http://ehostdoc.com/) or [Brat](http://brat.nlplab.org/) annotations as the reference standard. Import ontologies ()
+* RunEasyCIE
+* Compare
+* Debug
+* Export
 
 
