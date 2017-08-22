@@ -20,7 +20,7 @@ EasyCIE is under active development. The components are expanding rapidly. In th
 * [FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java): allows customizable conversion among UIMA types.
 * [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java): allows to draw document level conclusion from mention level annotations using customizable rules.
 
-## Configure your rules
+## Configure your pipeline
 All the components below are configurable through an excel file:
 * [Configure RuSH](https://github.com/jianlins/RuSH)
 * [Configure FastNER](https://github.com/jianlins/FastNER)
