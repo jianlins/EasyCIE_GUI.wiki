@@ -1,5 +1,9 @@
 EasyCIE(GUI) is a rule-based clinical information extraction tool for non-NLP([natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing)) expert users. It a GUI wrapper on top of [EasyCIE](https://github.com/jianlins/easycie), an UIMA-based command line version that allows executing on servers.
 
+## Releases
+The most recent compiled releases can be found at:
+https://drive.google.com/drive/folders/0B0hTn1B4kXcPM2hOZDZwY2NOTG8?usp=sharing
+
 Although this GUI component is designed to be easily extensible for adapting different databases and wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
 
 ## EasyCIE(GUI) functionalities
@@ -28,9 +32,6 @@ All the components below are configurable through an excel file:
 * [Configure DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java)
 * [Configure RuSH](https://github.com/jianlins/RuSH)
 
-## Releases
-The most recent compiled releases can be found at:
-https://drive.google.com/drive/folders/0B0hTn1B4kXcPM2hOZDZwY2NOTG8?usp=sharing
 
 
 
