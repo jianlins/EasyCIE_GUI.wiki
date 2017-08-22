@@ -3,7 +3,7 @@ EasyCIE(GUI) is a rule-based clinical information extraction tool for non-NLP([n
 Although this GUI component is designed to be extensible for wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
 
 # EasyCIE NLP components
-The EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
+EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
 * [RuSH](https://github.com/jianlins/RuSH): an efficient, reliable, and easy adaptable rule-based sentence segmentation solution.
 * [FastNER](https://github.com/jianlins/FastNER): a speed-optimized dictionary-based (name entity recognition)[https://en.wikipedia.org/wiki/Named-entity_recognition] solution.
 * [FastContext](https://github.com/jianlins/FastContext): an optimized Java implementation of the ConText algorithm (https://www.ncbi.nlm.nih.gov/pubmed/23920642).
