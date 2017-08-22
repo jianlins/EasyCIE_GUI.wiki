@@ -22,11 +22,11 @@ EasyCIE is under active development. The components are expanding rapidly. In th
 
 ## Configure your pipeline
 All the components below are configurable through an excel file:
-* [Configure RuSH](https://github.com/jianlins/RuSH)
 * [Configure FastNER](https://github.com/jianlins/FastNER)
 * [Configure FastContext](https://github.com/jianlins/FastContext)
 * [Configure FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java)
 * [Configure DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java)
+* [Configure RuSH](https://github.com/jianlins/RuSH)
 
 ## Releases
 The most recent compiled releases can be found at:
