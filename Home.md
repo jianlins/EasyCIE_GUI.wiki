@@ -7,7 +7,7 @@ https://drive.google.com/drive/folders/0B0hTn1B4kXcPM2hOZDZwY2NOTG8?usp=sharing
 Although this GUI component is designed to be easily extensible for adapting different databases and wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
 
 ## EasyCIE(GUI) functionalities
-<img src="https://lh6.googleusercontent.com/L6kpOrQimRAW8ZFr7qKLI7ot31QJPVBfnqBpG9SqvdHMeRSQxQyZ0eV_K0DCbbhAQXRg7Wn-=w1600-h794-rw" height="364" width="511" >
+<img src="https://lh3.googleusercontent.com/9NaJIYuJsZzc-27QOHQsD-qRz_xuPkc8KIXo6EuMBckLNEk1REQ6Sk3MOKWcCUNMWrkSC-rlaZ8PqIE17znlTAEWSZ-bIZaHtO_H4mDJYFNWk4X6T7VsZaN0BJ98CD_B6hxvsUTWvNfBfwUd3TMdsY31kqWqScvE--pmvNoDzVAl6PtVGiKoinQkjBHy8nIHf9EUy_h9BQqzCM6RD_MJD4NEF61G-kEnPfNwCVyHoZnTELyTI0kNEEtFZ4VGcIQVecEiCpJRojHVsl9TJcBTkq9QXPITkrTRb8YBBi19Gh9-ynaZ3odSXCwuDvn2wIZUh96jX7tSRvLY8At7otuyuIn4np7ZCoAy_r1UsX0QmM3y04Wejw9YtjyXYvSq7dwXy58lZxZaVq31644WGO-U9IlIgOEcWCbDwGXMsG2Nl78nlf6rKYHNJ-jLw9Jkx507OrB-zodehgTVhEHe_DUuWlnj28_F1hVaYezpT-RV996TJNkA6o_VxRwm30gBi_CYaCLgC3WCW80zVjguq-HcFQfJbLsfiLLh2W3cmGuVEHs_doCXB0YbPn9vriGk0XufLsNDB-1ccK41Qpzp1OFKsKKkV3k0fu8kfzxW3lC4je3wrP36Udm1zXFw6u-8paZyU795y-kzl8LXmqxcH9gJJq4SfP0tl9Iq7-9NXREsSeB9=w1022-h728-no" height="364" width="511" >
 
 
 * [Import](import): Import documents from files into database. Import [eHOST](http://ehostdoc.com/) or [Brat](http://brat.nlplab.org/) annotations as the reference standard. Import ontologies (https://github.com/Blulab-Utah/resource_ontologies)
