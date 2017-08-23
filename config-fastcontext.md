@@ -1,6 +1,6 @@
 ## Rule grammar
 1. \\w+ represents any token, including a punctuation or a word (depends on whether the tokenizer tokenized punctuation or not)
-2. > followed by a number X, represents any number greater than X.
+2. \> followed by a number X, represents any number greater than X.
 
 ## Rule component
 Each rule consists of 5 components: rule string, direction, trigger type, modifier value, window size.
