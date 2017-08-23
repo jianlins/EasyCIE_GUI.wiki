@@ -13,8 +13,8 @@
 * [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java)
 
 ### Configure your pipeline
-* [Configure FastNER](https://github.com/jianlins/FastNER)
-* [Configure FastContext](https://github.com/jianlins/FastContext)
-* [Configure FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java)
-* [Configure DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java)
+* [Configure FastNER](config-fastner)
+* [Configure FastContext](config-fastcontext)
+* [Configure FeatureInferenceAnnotator](config-featureinferencer)
+* [Configure DocInferenceAnnotator](config-docinferencer)
 * [Configure RuSH](https://github.com/jianlins/RuSH)
