@@ -11,4 +11,5 @@ Each rule consists of 5 components: rule string, direction, trigger type, modifi
 
 ### Examples:
 * denied any	forward	trigger	negated	10
+<p>
  This rule means if "denied any" is found left to a target concept within 10 tokens, then this concept will be sign a context value "negated."
