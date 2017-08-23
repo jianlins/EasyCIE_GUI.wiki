@@ -1,5 +1,5 @@
 ## Run the pipeline
-After configure all the rules files, you can click "RunEasyCIE" to execute the information extraction pipeline.
+After configure all the rules files, you can click "RunEasyCIE" to execute the information extraction pipeline. Regarding how to configure the rules, please check the configuration sections from the right sidebar.
 <img src="https://lh3.googleusercontent.com/W4xO6MbHl1Q8CuwqyKO0DxVRxBjq8b9JC1C0nhZF7NAnFZUhBdQodRbUa3iTf9VIPLfPCcqiU2Jqix5iAosDPJKyrP7QdsZ-WB_q_uJK98ok2CDtFRfX4PlGDcM5RveGyxg7PM3WcHIZkeHrybFF8X89-VZGbJ5ioam9WFaB9Yqlrxu270Jlij-QcIIqBFy2MqrFLucrNedrDWSK-Fwm0_zBRIF7QYzVQ5wbBtfo9LWWDlwemhqhtt8NShrg-HZrz92rsDNQN0yLvFg3f2DFSGd9g3QrAbQGTgzCq-YWX-ixUK9YP_D5-6-PrN9SXCwsXCrkXDPB_8Ost1wog9ana0349u8WavebLzjarZvFifRgr_CQNRDjPQ81i8FeyGR67I7Ky-bNvXgeiYMmpYoW59SKyZu3rvMYb_VBfNG_rBNkbssmz3Hp3RSZFE7ozGqcyX9uM7heUww4ZPdVqIDhamuhlO-pNyEb8RDcJaEAgOC2AL6bh6YQUFaXG3rpR9flWQ2uMt8OQNRroSvlZ62X5MeGpAHDX_tReoM9BtvjgKgLlnoTKTLRb5QWQUq9xT1oGKrvdwQ1jtKcYiPZMVFG9oTqDB1vW-Keqyv2CT4eumrBM4LztUg4aRkGjGQ_o_3sR-CvVU-CW3fiJ_rTNQmHuFHfyv5PF0zagRmFXXs=w636-h493-no" height="493" width="636" >
 
 ## Review the output
