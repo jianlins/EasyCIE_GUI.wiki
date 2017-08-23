@@ -19,7 +19,7 @@ Although this GUI component is designed to be easily extensible for adapting dif
 ## EasyCIE NLP components
 EasyCIE is under active development. The components are expanding rapidly. In the current released version, the built-in NLP pipeline includes the following components:
 * [RuSH](https://github.com/jianlins/RuSH): an efficient, reliable, and easy adaptable rule-based sentence segmentation solution.
-* [FastNER](https://github.com/jianlins/FastNER): a speed-optimized dictionary-based (name entity recognition)[https://en.wikipedia.org/wiki/Named-entity_recognition] solution.
+* [FastNER](https://github.com/jianlins/FastNER): a speed-optimized dictionary-based [name entity recognition](https://en.wikipedia.org/wiki/Named-entity_recognition) solution.
 * [FastContext](https://github.com/jianlins/FastContext): an optimized Java implementation of the ConText algorithm (https://www.ncbi.nlm.nih.gov/pubmed/23920642).
 * [FeatureInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/FeatureInferenceAnnotator.java): allows customizable conversion among UIMA types.
 * [DocInferenceAnnotator](https://github.com/jianlins/easycie/blob/master/src/main/java/edu/utah/bmi/nlp/ae/DocInferenceAnnotator.java): allows to draw document level conclusion from mention level annotations using customizable rules.
