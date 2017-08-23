@@ -6,8 +6,8 @@ Document inferencer is used to make a document level conclusion based on the cor
 
 ### Examples:
 * Pos_Doc	IND_PNEUMONIA
-<p>
+
 If any annotation with "IND_PNEUMONIA" type found in a document, create a "Pos_Doc" annotation at the document beginning (document level annotation).
 * Neg_Doc
-<p>
+
 If no rules above is matched, create a "Neg_Doc" annotation at the document beginning (document level annotation).
