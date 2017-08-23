@@ -7,4 +7,5 @@ A Feature Inferencer rule consists of 3 components:
 
 ### Examples:
  * NegatedConcept	Concept	Negation:negated
+<p>
 This rule means if any annotation with the type of "Concept" has a "negated" value of the feature "Negation", convert this annotation to "NegatedConcept" type.
