@@ -33,6 +33,6 @@ All the components below are configurable through an excel file:
 * [Configure RuSH](https://github.com/jianlins/RuSH)
 
 ## Suggestions & Comments
-If you have any issues, suggestions or comments regarding using EasyCIE, feel free to leave a messages in [issue](https://github.com/jianlins/EasyCIE_GUI/issues)
+If you have any issues, suggestions or comments regarding using EasyCIE, feel free to leave a messages in [issues](https://github.com/jianlins/EasyCIE_GUI/issues).
 
 
