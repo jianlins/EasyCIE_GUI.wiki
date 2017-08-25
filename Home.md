@@ -35,4 +35,7 @@ All the components below are configurable through an excel file:
 ## Suggestions & Comments
 If you have any issues, suggestions or comments regarding using EasyCIE, feel free to leave a messages in [issues](https://github.com/jianlins/EasyCIE_GUI/issues).
 
+## Acknowledgement
+Special thanks to Danielle Mowery for helping the EasyCIE tutorial at ICHI2017. The tutorial material can be accessed at [google drive](https://drive.google.com/drive/folders/0B0hTn1B4kXcPM2hOZDZwY2NOTG8?usp=sharing).
 
+All the demonstration examples are pulled from [MIMIC II demo dataset](https://physionet.org/mimic2/demo/). Thanks to PhysioNet for making this de-identified dataset publically available for free.
