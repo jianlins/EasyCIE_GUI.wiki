@@ -1,4 +1,4 @@
-EasyCIE(GUI) is a rule-based clinical information extraction tool for non-NLP([natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing)) expert users. It a GUI wrapper on top of [EasyCIE](https://github.com/jianlins/easycie), an UIMA-based command line version that allows executing on servers.
+EasyCIE(GUI) is a rule-based clinical information extraction tool designed for non-NLP([natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing)) expert users. It a GUI wrapper on top of [EasyCIE](https://github.com/jianlins/easycie), an UIMA-based command line version that allows executing on servers.
 
 ## Downloads
 The most recent compiled releases can be found at:
