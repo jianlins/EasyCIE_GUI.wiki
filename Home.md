@@ -2,6 +2,8 @@ EasyCIE(GUI) is a rule-based clinical information extraction tool designed for n
 
 ## Downloads
 The most recent compiled releases can be found at:
+https://github.com/jianlins/EasyCIE_GUI/releases/download/v3.0.4/EasyCIE_3.0.4_SNAPSHOT_wo_jdk.zip
+For archived versions, check:
 https://drive.google.com/drive/folders/0B0hTn1B4kXcPM2hOZDZwY2NOTG8?resourcekey=0-HCxPm8qS6ohgMkf516zhCw&usp=sharing
 
 Although this GUI component is designed to be easily extensible for adapting different databases and wrapping other pipelines without hard coding, this wiki is mainly written as a user guide for EasyCIE(GUI).
